@@ -1,5 +1,3 @@
-# Estudio de viabilidad del Sistema (EVS)
-
 ## 1.1 Descripción General del sistema.
 BiblioGames es una app diseñada para organización de productos de entretenimiento (videojuegos, películas, música, series, libros) con el cual los usuarios podrán controlar el gasto que realizan, ordenar su contenido y compartirlo con sus amigos
 
