@@ -1,0 +1,1 @@
+La gestión del proyecto viene totalmente documentada en la matriz de trazabilidad de requisitos
